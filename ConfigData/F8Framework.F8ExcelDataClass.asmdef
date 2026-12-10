@@ -2,7 +2,7 @@
     "name": "F8Framework.F8ExcelDataClass",
     "references": [
         "F8Framework.Core",
-        "LitJson"
+        "Luban.Runtime"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

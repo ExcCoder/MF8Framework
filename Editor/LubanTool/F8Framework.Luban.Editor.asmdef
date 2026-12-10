@@ -1,0 +1,23 @@
+{
+    "name": "F8Framework.Luban.Editor",
+    "rootNamespace": "F8Framework.LubanConfig.Editor",
+    "references": [
+        "F8Framework.Core",
+        "F8Framework.Core.Editor",
+        "F8Framework.Luban.Runtime",
+        "Luban.Runtime",
+        "ICSharpCode.SharpZipLib",
+        "LitJson"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

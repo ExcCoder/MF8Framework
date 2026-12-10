@@ -2,14 +2,9 @@
 <linker>
   <assembly fullname="Assembly-CSharp" preserve="all" />
   <assembly fullname="Assembly-CSharp-firstpass" preserve="all" />
-  <assembly fullname="I18N" preserve="all" />
-  <assembly fullname="I18N.CJK" preserve="all" />
-  <assembly fullname="I18N.MidEast" preserve="all" />
-  <assembly fullname="I18N.Other" preserve="all" />
-  <assembly fullname="I18N.Rare" preserve="all" />
-  <assembly fullname="I18N.West" preserve="all" />
   <assembly fullname="ICSharpCode.SharpZipLib" preserve="all" />
-  <assembly fullname="Excel" preserve="all" />
+  <assembly fullname="Luban.Runtime" preserve="all" />
+  <assembly fullname="F8Framework.Luban.Runtime" preserve="all" />
   <assembly fullname="LitJson" preserve="all" />
   <assembly fullname="kcp2k" preserve="all" />
   <assembly fullname="SimpleWebTransport" preserve="all" />

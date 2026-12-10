@@ -1,0 +1,26 @@
+{
+    "name": "F8Framework.Luban.Editor.Tests",
+    "rootNamespace": "F8Framework.LubanConfig.Editor.Tests",
+    "references": [
+        "F8Framework.Core",
+        "F8Framework.Core.Editor",
+        "F8Framework.Luban.Runtime",
+        "F8Framework.Luban.Editor",
+        "F8Framework.F8ExcelDataClass",
+        "Luban.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

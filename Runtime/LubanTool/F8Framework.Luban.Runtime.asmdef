@@ -1,0 +1,17 @@
+{
+    "name": "F8Framework.Luban.Runtime",
+    "rootNamespace": "F8Framework.LubanConfig",
+    "references": [
+        "F8Framework.Core",
+        "Luban.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
