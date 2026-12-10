@@ -5,6 +5,7 @@
   <assembly fullname="ICSharpCode.SharpZipLib" preserve="all" />
   <assembly fullname="Luban.Runtime" preserve="all" />
   <assembly fullname="F8Framework.Luban.Runtime" preserve="all" />
+  <assembly fullname="MCPForUnity.Runtime" preserve="all" />
   <assembly fullname="LitJson" preserve="all" />
   <assembly fullname="kcp2k" preserve="all" />
   <assembly fullname="SimpleWebTransport" preserve="all" />
